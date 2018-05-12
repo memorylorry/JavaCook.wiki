@@ -1,4 +1,3 @@
-## JavaCook wiki!
 Welcome to visit this page. It's very happy you are interested in JAVA. I have three questions for you:
 
 1. Which order is class load?(If exist static class modifier)
